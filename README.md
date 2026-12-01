@@ -1,13 +1,18 @@
-### Building toward *agents that work.*
+```
+// BUILDING TOWARD AGENTS THAT WORK.
 
 I'm Enes. My focus now is large language models, AI agents and automation.
-My public projects so far are mostly computer vision; building in this new direction is what comes next.
+My public projects so far are mostly computer vision; building in this new
+direction is what comes next.
 
-**Focus** LLMs, agents, automation · **Base** Python · **Site** [enescatalca.github.io](https://enescatalca.github.io)
+FOCUS   LLMs, agents, automation
+BASE    Python
+SITE    enescatalca.github.io
+```
 
 ---
 
-#### Earlier work
+#### // EARLIER WORK
 
 | | Project | What it does | Stack |
 | --- | --- | --- | --- |
@@ -18,7 +23,7 @@ My public projects so far are mostly computer vision; building in this new direc
 | 05 | [MAL Tierlist Maker](https://github.com/EnesCatalca/mal-tierlist-maker) | Turns a MyAnimeList profile into a tier list you can rearrange by dragging and export as PNG. | React |
 | 06 | An agent | The first project in the new direction. In progress. | Soon |
 
-#### Open source
+#### // OPEN SOURCE
 
 | | Project | Contribution | Status |
 | --- | --- | --- | --- |
